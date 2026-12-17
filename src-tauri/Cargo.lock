@@ -4737,7 +4737,7 @@ dependencies = [
 
 [[package]]
 name = "phi-tk-cli"
-version = "1.2.4"
+version = "1.2.5"
 dependencies = [
  "anyhow",
  "atty",
@@ -4779,7 +4779,7 @@ dependencies = [
 
 [[package]]
 name = "phi-tk-mini-lib"
-version = "1.2.4"
+version = "1.2.5"
 dependencies = [
  "anyhow",
  "ash 0.38.0+1.3.281",
@@ -5010,7 +5010,7 @@ checksum = "3d595e54a326bc53c1c197b32d295e14b169e3cfeaa8dc82b529f947fba6bcf5"
 [[package]]
 name = "prpr"
 version = "0.4.0"
-source = "git+https://github.com/CMDBookDevelope/Phi-TKC-render-lib?rev=81a8886f0882f5bb47d033d828d596dec3d9ede5#81a8886f0882f5bb47d033d828d596dec3d9ede5"
+source = "git+https://github.com/CMDBookDevelope/Phi-TKC-render-lib?rev=1149fb433122dccebfec88e016c04bf765f9ee2b#1149fb433122dccebfec88e016c04bf765f9ee2b"
 dependencies = [
  "anyhow",
  "arc-swap",
@@ -5092,7 +5092,7 @@ dependencies = [
 [[package]]
 name = "prpr-avc"
 version = "0.1.0"
-source = "git+https://github.com/CMDBookDevelope/Phi-TKC-render-lib?rev=81a8886f0882f5bb47d033d828d596dec3d9ede5#81a8886f0882f5bb47d033d828d596dec3d9ede5"
+source = "git+https://github.com/CMDBookDevelope/Phi-TKC-render-lib?rev=1149fb433122dccebfec88e016c04bf765f9ee2b#1149fb433122dccebfec88e016c04bf765f9ee2b"
 dependencies = [
  "anyhow",
  "tracing",
