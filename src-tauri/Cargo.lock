@@ -3449,7 +3449,7 @@ dependencies = [
 [[package]]
 name = "macroquad"
 version = "0.3.25"
-source = "git+https://github.com/CMDBookDevelope/prpr-macroquad#5a0c94bc45365e6871e72d25bb8f375afcce3ed6"
+source = "git+https://github.com/CMDBookDevelope/prpr-macroquad#b1bda9555b7c78be400ff3d67805d42435c5d69f"
 dependencies = [
  "bumpalo",
  "fontdue",
@@ -3463,7 +3463,7 @@ dependencies = [
 [[package]]
 name = "macroquad_macro"
 version = "0.1.7"
-source = "git+https://github.com/CMDBookDevelope/prpr-macroquad#5a0c94bc45365e6871e72d25bb8f375afcce3ed6"
+source = "git+https://github.com/CMDBookDevelope/prpr-macroquad#b1bda9555b7c78be400ff3d67805d42435c5d69f"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -3563,14 +3563,13 @@ checksum = "68354c5c6bd36d73ff3feceb05efa59b6acb7626617f4962be322a825e61f79a"
 [[package]]
 name = "miniquad"
 version = "0.3.15"
-source = "git+https://github.com/CMDBookDevelope/prpr-miniquad#404baa6de3866118b60beda0a3a28dc437c05983"
+source = "git+https://github.com/CMDBookDevelope/prpr-miniquad#1c40217912d1eb9472fb79d85a37b025cce013f8"
 dependencies = [
  "ash 0.37.3+1.3.251",
  "ash-window",
  "gpu-allocator 0.26.0",
  "keyboard-types 0.8.3",
  "libc",
- "log",
  "metal",
  "napi-build-ohos",
  "napi-derive-ohos",
@@ -5011,7 +5010,7 @@ checksum = "3d595e54a326bc53c1c197b32d295e14b169e3cfeaa8dc82b529f947fba6bcf5"
 [[package]]
 name = "prpr"
 version = "0.4.0"
-source = "git+https://github.com/CMDBookDevelope/Phi-TKC-render-lib?rev=1149fb433122dccebfec88e016c04bf765f9ee2b#1149fb433122dccebfec88e016c04bf765f9ee2b"
+source = "git+https://github.com/CMDBookDevelope/Phi-TKC-render-lib?rev=e7e4abe0b1335dc366d8377008a1239c7da90102#e7e4abe0b1335dc366d8377008a1239c7da90102"
 dependencies = [
  "anyhow",
  "arc-swap",
@@ -5093,7 +5092,7 @@ dependencies = [
 [[package]]
 name = "prpr-avc"
 version = "0.1.0"
-source = "git+https://github.com/CMDBookDevelope/Phi-TKC-render-lib?rev=1149fb433122dccebfec88e016c04bf765f9ee2b#1149fb433122dccebfec88e016c04bf765f9ee2b"
+source = "git+https://github.com/CMDBookDevelope/Phi-TKC-render-lib?rev=e7e4abe0b1335dc366d8377008a1239c7da90102#e7e4abe0b1335dc366d8377008a1239c7da90102"
 dependencies = [
  "anyhow",
  "tracing",
