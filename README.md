@@ -181,10 +181,7 @@ Phi-TK-cli/
 
 ## 致谢 / Acknowledgements
 
-- **噪域（`blockAreaList`）数据模型**来自 [Ameiro-sudo/Phi-TK](https://github.com/Ameiro-sudo/Phi-TK)（`noise-build` 分支），
-  渲染参考 [ziheng18/block-area-edit](https://github.com/ziheng18/block-area-edit)（GPL-3.0-only）的「实机贴合」模型，
-  经 [Phi-TKC](https://github.com/CMDBookDevelope/Phi-TKC) 适配为后端无关（Vulkan 兼容）的 Rust 实现。
-  感谢两个项目的作者对 Phigros 9th-chapter 噪域所做的逆向与实现工作。
+- **噪域（`blockAreaList`）游玩样式与渲染逻辑**参考并适配自 [Phira-Pro/Phira-Pro](https://github.com/Phira-Pro/Phira-Pro/tree/3572792895ed4bff00b8cfe32860a74b5be70552)，固定基准为 [`3572792`](https://github.com/Phira-Pro/Phira-Pro/commit/3572792895ed4bff00b8cfe32860a74b5be70552)。上游主程序使用 GPL-3.0-only，完整许可见上游仓库。
 
 ## 许可证
 
