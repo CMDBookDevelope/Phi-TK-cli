@@ -32,7 +32,7 @@ anyhow = { version = "1.0.70", features = ["backtrace"] }
 #prpr = { git = "https://github.com/CMDBookDevelope/Phi-TKC-render-lib", package = "prpr", branch = "render-lib" }
 #macroquad = { git = "https://github.com/CMDBookDevelope/prpr-macroquad", default-features = false }
 macroquad = { git = "https://github.com/CMDBookDevelope/prpr-macroquad", default-features = false }
-prpr = { git = "https://github.com/CMDBookDevelope/Phi-TKC-render-lib", package = "prpr", rev = "e7e4abe0b1335dc366d8377008a1239c7da90102" }
+prpr = { git = "https://github.com/CMDBookDevelope/Phi-TKC-render-lib", package = "prpr", rev = "d2aafd6a6a0951afa223a6854ace52a34a8259ae" }
 phi-tk-mini-lib = { path = "mini-lib" }
 
 #sasa = {path = "/home/link/sasa"}
